@@ -1,0 +1,25 @@
+{
+  "merge_burst": {
+    "sheet": "effects/animations/merge_burst_sheet_4x3.png",
+    "frames": 12,
+    "cols": 4,
+    "cell": 256,
+    "fps": 24
+  },
+  "dust_puff": {
+    "sheet": "effects/animations/dust_puff_sheet_5x2.png",
+    "frames": 10,
+    "cols": 5,
+    "cell": 256,
+    "fps": 20
+  },
+  "warning_flash": {
+    "sheet": "effects/animations/warning_flash_sheet_4x2.png",
+    "frames": 8,
+    "cols": 4,
+    "cell": 256,
+    "fps": 12
+  },
+  "drop_guide": "effects/drop_guide_dashed_line_96x900.png",
+  "merge_text": "effects/merge_text_effect.png"
+}

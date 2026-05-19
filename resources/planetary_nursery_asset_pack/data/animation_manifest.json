@@ -1,0 +1,75 @@
+{
+  "merge_burst": {
+    "fps": 24,
+    "loop": false,
+    "frames": [
+      "effects/animations/merge_burst_frames/merge_burst_00.png",
+      "effects/animations/merge_burst_frames/merge_burst_01.png",
+      "effects/animations/merge_burst_frames/merge_burst_02.png",
+      "effects/animations/merge_burst_frames/merge_burst_03.png",
+      "effects/animations/merge_burst_frames/merge_burst_04.png",
+      "effects/animations/merge_burst_frames/merge_burst_05.png",
+      "effects/animations/merge_burst_frames/merge_burst_06.png",
+      "effects/animations/merge_burst_frames/merge_burst_07.png",
+      "effects/animations/merge_burst_frames/merge_burst_08.png",
+      "effects/animations/merge_burst_frames/merge_burst_09.png",
+      "effects/animations/merge_burst_frames/merge_burst_10.png",
+      "effects/animations/merge_burst_frames/merge_burst_11.png"
+    ],
+    "sheet": "effects/animations/merge_burst_sheet_4x3.png",
+    "sheet_grid": {
+      "cols": 4,
+      "rows": 3,
+      "cell_w": 512,
+      "cell_h": 512
+    }
+  },
+  "pop_puff": {
+    "fps": 24,
+    "loop": false,
+    "frames": [
+      "effects/animations/pop_puff_frames/pop_puff_00.png",
+      "effects/animations/pop_puff_frames/pop_puff_01.png",
+      "effects/animations/pop_puff_frames/pop_puff_02.png",
+      "effects/animations/pop_puff_frames/pop_puff_03.png",
+      "effects/animations/pop_puff_frames/pop_puff_04.png",
+      "effects/animations/pop_puff_frames/pop_puff_05.png",
+      "effects/animations/pop_puff_frames/pop_puff_06.png",
+      "effects/animations/pop_puff_frames/pop_puff_07.png",
+      "effects/animations/pop_puff_frames/pop_puff_08.png",
+      "effects/animations/pop_puff_frames/pop_puff_09.png"
+    ],
+    "sheet": "effects/animations/pop_puff_sheet_5x2.png",
+    "sheet_grid": {
+      "cols": 5,
+      "rows": 2,
+      "cell_w": 512,
+      "cell_h": 512
+    }
+  },
+  "black_hole_warp": {
+    "fps": 18,
+    "loop": true,
+    "frames": [
+      "effects/animations/black_hole_warp_frames/black_hole_warp_00.png",
+      "effects/animations/black_hole_warp_frames/black_hole_warp_01.png",
+      "effects/animations/black_hole_warp_frames/black_hole_warp_02.png",
+      "effects/animations/black_hole_warp_frames/black_hole_warp_03.png",
+      "effects/animations/black_hole_warp_frames/black_hole_warp_04.png",
+      "effects/animations/black_hole_warp_frames/black_hole_warp_05.png",
+      "effects/animations/black_hole_warp_frames/black_hole_warp_06.png",
+      "effects/animations/black_hole_warp_frames/black_hole_warp_07.png",
+      "effects/animations/black_hole_warp_frames/black_hole_warp_08.png",
+      "effects/animations/black_hole_warp_frames/black_hole_warp_09.png",
+      "effects/animations/black_hole_warp_frames/black_hole_warp_10.png",
+      "effects/animations/black_hole_warp_frames/black_hole_warp_11.png"
+    ],
+    "sheet": "effects/animations/black_hole_warp_sheet_4x3.png",
+    "sheet_grid": {
+      "cols": 4,
+      "rows": 3,
+      "cell_w": 512,
+      "cell_h": 512
+    }
+  }
+}

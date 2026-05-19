@@ -1,0 +1,121 @@
+{
+  "game_title": "City Builder Drop",
+  "merge_chain": [
+    {
+      "level": 1,
+      "id": "tent",
+      "label": "Tent",
+      "score_value": 1,
+      "physics_radius_px_1080_board": 58,
+      "modern_sprite": "sprites/buildings/modern/tent.png",
+      "old_time_sprite": "sprites/buildings/old_time/tent.png",
+      "future_sprite": "sprites/buildings/future/tent.png",
+      "icon": "ui/icons/tent_icon_128.png",
+      "merge_into": "shack"
+    },
+    {
+      "level": 2,
+      "id": "shack",
+      "label": "Shack",
+      "score_value": 3,
+      "physics_radius_px_1080_board": 72,
+      "modern_sprite": "sprites/buildings/modern/shack.png",
+      "old_time_sprite": "sprites/buildings/old_time/shack.png",
+      "future_sprite": "sprites/buildings/future/shack.png",
+      "icon": "ui/icons/shack_icon_128.png",
+      "merge_into": "house"
+    },
+    {
+      "level": 3,
+      "id": "house",
+      "label": "House",
+      "score_value": 6,
+      "physics_radius_px_1080_board": 90,
+      "modern_sprite": "sprites/buildings/modern/house.png",
+      "old_time_sprite": "sprites/buildings/old_time/house.png",
+      "future_sprite": "sprites/buildings/future/house.png",
+      "icon": "ui/icons/house_icon_128.png",
+      "merge_into": "apartment"
+    },
+    {
+      "level": 4,
+      "id": "apartment",
+      "label": "Apartment",
+      "score_value": 10,
+      "physics_radius_px_1080_board": 112,
+      "modern_sprite": "sprites/buildings/modern/apartment.png",
+      "old_time_sprite": "sprites/buildings/old_time/apartment.png",
+      "future_sprite": "sprites/buildings/future/apartment.png",
+      "icon": "ui/icons/apartment_icon_128.png",
+      "merge_into": "skyscraper"
+    },
+    {
+      "level": 5,
+      "id": "skyscraper",
+      "label": "Skyscraper",
+      "score_value": 15,
+      "physics_radius_px_1080_board": 138,
+      "modern_sprite": "sprites/buildings/modern/skyscraper.png",
+      "old_time_sprite": "sprites/buildings/old_time/skyscraper.png",
+      "future_sprite": "sprites/buildings/future/skyscraper.png",
+      "icon": "ui/icons/skyscraper_icon_128.png",
+      "merge_into": "district"
+    },
+    {
+      "level": 6,
+      "id": "district",
+      "label": "District",
+      "score_value": 21,
+      "physics_radius_px_1080_board": 168,
+      "modern_sprite": "sprites/buildings/modern/district.png",
+      "old_time_sprite": "sprites/buildings/old_time/district.png",
+      "future_sprite": "sprites/buildings/future/district.png",
+      "icon": "ui/icons/district_icon_128.png",
+      "merge_into": "metropolis"
+    },
+    {
+      "level": 7,
+      "id": "metropolis",
+      "label": "Metropolis",
+      "score_value": 28,
+      "physics_radius_px_1080_board": 205,
+      "modern_sprite": "sprites/buildings/modern/metropolis.png",
+      "old_time_sprite": "sprites/buildings/old_time/metropolis.png",
+      "future_sprite": "sprites/buildings/future/metropolis.png",
+      "icon": "ui/icons/metropolis_icon_128.png",
+      "merge_into": "megacity"
+    },
+    {
+      "level": 8,
+      "id": "megacity",
+      "label": "Megacity",
+      "score_value": 36,
+      "physics_radius_px_1080_board": 245,
+      "modern_sprite": "sprites/buildings/modern/megacity.png",
+      "old_time_sprite": "sprites/buildings/old_time/megacity.png",
+      "future_sprite": "sprites/buildings/future/megacity.png",
+      "icon": "ui/icons/megacity_icon_128.png",
+      "merge_into": null
+    }
+  ],
+  "recommended_spawn_levels": [
+    "tent",
+    "shack",
+    "house"
+  ],
+  "spawn_weights": {
+    "tent": 0.5,
+    "shack": 0.32,
+    "house": 0.18
+  },
+  "physics": {
+    "gravity": 9.8,
+    "linear_damping": 0.18,
+    "angular_damping": 0.12,
+    "restitution": 0.12,
+    "friction": 0.55,
+    "sleep_threshold": 0.08,
+    "merge_match_rule": "same level, contact duration >= 0.12s, relative velocity <= 5.0",
+    "lose_line": "top dashed warning line reached for 2.0 seconds after object settles"
+  }
+}

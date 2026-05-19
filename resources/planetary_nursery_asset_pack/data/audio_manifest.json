@@ -1,0 +1,26 @@
+{
+  "music": {
+    "nursery_loop": "audio/music/music_nursery_in_space_loop_16s.wav"
+  },
+  "sfx": {
+    "ui_click": "audio/sfx/sfx_ui_click.wav",
+    "ui_hover": "audio/sfx/sfx_ui_hover.wav",
+    "object_drop": "audio/sfx/sfx_object_drop.wav",
+    "object_bounce": "audio/sfx/sfx_object_bounce.wav",
+    "soft_pop": "audio/sfx/sfx_soft_pop.wav",
+    "merge_small": "audio/sfx/sfx_merge_small.wav",
+    "merge_big": "audio/sfx/sfx_merge_big.wav",
+    "star_ignite": "audio/sfx/sfx_star_ignite.wav",
+    "black_hole_warp": "audio/sfx/sfx_black_hole_warp.wav",
+    "game_over": "audio/sfx/sfx_game_over.wav",
+    "new_record": "audio/sfx/sfx_new_record.wav",
+    "dust_spawn": "audio/sfx/sfx_dust_spawn.wav",
+    "pebble_plink": "audio/sfx/sfx_pebble_plink.wav",
+    "asteroid_thud": "audio/sfx/sfx_asteroid_thud.wav",
+    "moon_bonk": "audio/sfx/sfx_moon_bonk.wav",
+    "gas_giant_whoosh": "audio/sfx/sfx_gas_giant_whoosh.wav",
+    "score_tick": "audio/sfx/sfx_score_tick.wav",
+    "next_piece": "audio/sfx/sfx_next_piece.wav"
+  },
+  "implementation_notes": "All WAV files are 44.1 kHz stereo, procedural placeholder/final-temp assets. Normalize in-engine to about -12 LUFS for SFX and -20 LUFS for BGM, then tune by ear."
+}

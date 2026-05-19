@@ -1,0 +1,625 @@
+{
+  "alpha_sprite_checks": [
+    {
+      "file": "sprites/buildings/modern/apartment.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 147881,
+      "semi_transparent_pixels": 21769,
+      "semi_transparent_in_eroded_interior": 9678,
+      "bbox": [
+        37,
+        41,
+        474,
+        470
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 107948
+    },
+    {
+      "file": "sprites/buildings/modern/district.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 128286,
+      "semi_transparent_pixels": 15434,
+      "semi_transparent_in_eroded_interior": 5681,
+      "bbox": [
+        28,
+        80,
+        476,
+        430
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 129635
+    },
+    {
+      "file": "sprites/buildings/modern/house.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 143921,
+      "semi_transparent_pixels": 21493,
+      "semi_transparent_in_eroded_interior": 10378,
+      "bbox": [
+        28,
+        59,
+        473,
+        451
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 112457
+    },
+    {
+      "file": "sprites/buildings/modern/megacity.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 105077,
+      "semi_transparent_pixels": 12837,
+      "semi_transparent_in_eroded_interior": 2398,
+      "bbox": [
+        28,
+        90,
+        479,
+        421
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 153509
+    },
+    {
+      "file": "sprites/buildings/modern/metropolis.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 103841,
+      "semi_transparent_pixels": 12505,
+      "semi_transparent_in_eroded_interior": 2654,
+      "bbox": [
+        33,
+        94,
+        478,
+        416
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 154759
+    },
+    {
+      "file": "sprites/buildings/modern/shack.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 115940,
+      "semi_transparent_pixels": 21323,
+      "semi_transparent_in_eroded_interior": 9087,
+      "bbox": [
+        28,
+        89,
+        475,
+        430
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 140064
+    },
+    {
+      "file": "sprites/buildings/modern/skyscraper.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 116036,
+      "semi_transparent_pixels": 18989,
+      "semi_transparent_in_eroded_interior": 8550,
+      "bbox": [
+        79,
+        28,
+        422,
+        483
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 140768
+    },
+    {
+      "file": "sprites/buildings/modern/tent.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 89608,
+      "semi_transparent_pixels": 19847,
+      "semi_transparent_in_eroded_interior": 8493,
+      "bbox": [
+        36,
+        91,
+        475,
+        427
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 167042
+    },
+    {
+      "file": "sprites/buildings/old_time/apartment.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 147881,
+      "semi_transparent_pixels": 21769,
+      "semi_transparent_in_eroded_interior": 9678,
+      "bbox": [
+        37,
+        41,
+        474,
+        470
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 107948
+    },
+    {
+      "file": "sprites/buildings/old_time/district.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 128286,
+      "semi_transparent_pixels": 15434,
+      "semi_transparent_in_eroded_interior": 5681,
+      "bbox": [
+        28,
+        80,
+        476,
+        430
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 129635
+    },
+    {
+      "file": "sprites/buildings/old_time/house.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 143921,
+      "semi_transparent_pixels": 21493,
+      "semi_transparent_in_eroded_interior": 10378,
+      "bbox": [
+        28,
+        59,
+        473,
+        451
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 112457
+    },
+    {
+      "file": "sprites/buildings/old_time/megacity.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 105077,
+      "semi_transparent_pixels": 12837,
+      "semi_transparent_in_eroded_interior": 2398,
+      "bbox": [
+        28,
+        90,
+        479,
+        421
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 153509
+    },
+    {
+      "file": "sprites/buildings/old_time/metropolis.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 103841,
+      "semi_transparent_pixels": 12505,
+      "semi_transparent_in_eroded_interior": 2654,
+      "bbox": [
+        33,
+        94,
+        478,
+        416
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 154759
+    },
+    {
+      "file": "sprites/buildings/old_time/shack.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 115940,
+      "semi_transparent_pixels": 21323,
+      "semi_transparent_in_eroded_interior": 9087,
+      "bbox": [
+        28,
+        89,
+        475,
+        430
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 140064
+    },
+    {
+      "file": "sprites/buildings/old_time/skyscraper.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 116036,
+      "semi_transparent_pixels": 18989,
+      "semi_transparent_in_eroded_interior": 8550,
+      "bbox": [
+        79,
+        28,
+        422,
+        483
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 140768
+    },
+    {
+      "file": "sprites/buildings/old_time/tent.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 89608,
+      "semi_transparent_pixels": 19847,
+      "semi_transparent_in_eroded_interior": 8493,
+      "bbox": [
+        36,
+        91,
+        475,
+        427
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 167042
+    },
+    {
+      "file": "sprites/buildings/future/apartment.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 147881,
+      "semi_transparent_pixels": 21769,
+      "semi_transparent_in_eroded_interior": 9678,
+      "bbox": [
+        37,
+        41,
+        474,
+        470
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 107948
+    },
+    {
+      "file": "sprites/buildings/future/district.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 128286,
+      "semi_transparent_pixels": 15434,
+      "semi_transparent_in_eroded_interior": 5681,
+      "bbox": [
+        28,
+        80,
+        476,
+        430
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 129635
+    },
+    {
+      "file": "sprites/buildings/future/house.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 143921,
+      "semi_transparent_pixels": 21493,
+      "semi_transparent_in_eroded_interior": 10378,
+      "bbox": [
+        28,
+        59,
+        473,
+        451
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 112457
+    },
+    {
+      "file": "sprites/buildings/future/megacity.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 105077,
+      "semi_transparent_pixels": 12837,
+      "semi_transparent_in_eroded_interior": 2398,
+      "bbox": [
+        28,
+        90,
+        479,
+        421
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 153509
+    },
+    {
+      "file": "sprites/buildings/future/metropolis.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 103841,
+      "semi_transparent_pixels": 12505,
+      "semi_transparent_in_eroded_interior": 2654,
+      "bbox": [
+        33,
+        94,
+        478,
+        416
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 154759
+    },
+    {
+      "file": "sprites/buildings/future/shack.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 115940,
+      "semi_transparent_pixels": 21323,
+      "semi_transparent_in_eroded_interior": 9087,
+      "bbox": [
+        28,
+        89,
+        475,
+        430
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 140064
+    },
+    {
+      "file": "sprites/buildings/future/skyscraper.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 116036,
+      "semi_transparent_pixels": 18989,
+      "semi_transparent_in_eroded_interior": 8550,
+      "bbox": [
+        79,
+        28,
+        422,
+        483
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 140768
+    },
+    {
+      "file": "sprites/buildings/future/tent.png",
+      "size": [
+        512,
+        512
+      ],
+      "visible_pixels": 89608,
+      "semi_transparent_pixels": 19847,
+      "semi_transparent_in_eroded_interior": 8493,
+      "bbox": [
+        36,
+        91,
+        475,
+        427
+      ],
+      "touches_canvas_edge": false,
+      "transparent_pixels": 167042
+    },
+    {
+      "file": "backgrounds/portrait_1080x1920/bg_day_city_1080x1920.png",
+      "mode": "RGB",
+      "size": [
+        1080,
+        1920
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/portrait_1080x1920/bg_future_city_1080x1920.png",
+      "mode": "RGB",
+      "size": [
+        1080,
+        1920
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/portrait_1080x1920/bg_night_city_1080x1920.png",
+      "mode": "RGB",
+      "size": [
+        1080,
+        1920
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/portrait_1080x1920/bg_old_time_city_1080x1920.png",
+      "mode": "RGB",
+      "size": [
+        1080,
+        1920
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/portrait_1080x1920/bg_rainy_city_1080x1920.png",
+      "mode": "RGB",
+      "size": [
+        1080,
+        1920
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/portrait_1080x1920/bg_storm_city_1080x1920.png",
+      "mode": "RGB",
+      "size": [
+        1080,
+        1920
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/portrait_1080x1920/bg_sunset_city_1080x1920.png",
+      "mode": "RGB",
+      "size": [
+        1080,
+        1920
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/source_thumbnails/concept_thumb_day.png",
+      "mode": "RGB",
+      "size": [
+        164,
+        124
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/source_thumbnails/concept_thumb_future.png",
+      "mode": "RGB",
+      "size": [
+        168,
+        124
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/source_thumbnails/concept_thumb_night.png",
+      "mode": "RGB",
+      "size": [
+        166,
+        124
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/source_thumbnails/concept_thumb_old_time.png",
+      "mode": "RGB",
+      "size": [
+        169,
+        124
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/source_thumbnails/concept_thumb_rainy.png",
+      "mode": "RGB",
+      "size": [
+        165,
+        124
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/source_thumbnails/concept_thumb_storm.png",
+      "mode": "RGB",
+      "size": [
+        173,
+        124
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/source_thumbnails/concept_thumb_sunset.png",
+      "mode": "RGB",
+      "size": [
+        161,
+        124
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/wide_1920x1080/bg_day_city_1920x1080.png",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/wide_1920x1080/bg_future_city_1920x1080.png",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/wide_1920x1080/bg_night_city_1920x1080.png",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/wide_1920x1080/bg_old_time_city_1920x1080.png",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/wide_1920x1080/bg_rainy_city_1920x1080.png",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/wide_1920x1080/bg_storm_city_1920x1080.png",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "alpha_expected": false
+    },
+    {
+      "file": "backgrounds/wide_1920x1080/bg_sunset_city_1920x1080.png",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "alpha_expected": false
+    }
+  ]
+}

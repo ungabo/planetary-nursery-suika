@@ -1,0 +1,66 @@
+{
+  "themes": {
+    "modern": {
+      "backgrounds": [
+        "day",
+        "sunset",
+        "night",
+        "rainy",
+        "storm"
+      ],
+      "sprite_dir": "sprites/buildings/modern",
+      "audio_loop": "audio/music/music_city_builder_modern_loop_16s.wav"
+    },
+    "old_time": {
+      "backgrounds": [
+        "old_time"
+      ],
+      "sprite_dir": "sprites/buildings/old_time",
+      "audio_loop": "audio/music/music_city_builder_old_time_loop_16s.wav"
+    },
+    "future": {
+      "backgrounds": [
+        "future"
+      ],
+      "sprite_dir": "sprites/buildings/future",
+      "audio_loop": "audio/music/music_city_builder_future_loop_16s.wav"
+    }
+  },
+  "background_paths": {
+    "day": {
+      "wide": "backgrounds/wide_1920x1080/bg_day_city_1920x1080.png",
+      "portrait": "backgrounds/portrait_1080x1920/bg_day_city_1080x1920.png",
+      "source_thumbnail": "backgrounds/source_thumbnails/concept_thumb_day.png"
+    },
+    "sunset": {
+      "wide": "backgrounds/wide_1920x1080/bg_sunset_city_1920x1080.png",
+      "portrait": "backgrounds/portrait_1080x1920/bg_sunset_city_1080x1920.png",
+      "source_thumbnail": "backgrounds/source_thumbnails/concept_thumb_sunset.png"
+    },
+    "night": {
+      "wide": "backgrounds/wide_1920x1080/bg_night_city_1920x1080.png",
+      "portrait": "backgrounds/portrait_1080x1920/bg_night_city_1080x1920.png",
+      "source_thumbnail": "backgrounds/source_thumbnails/concept_thumb_night.png"
+    },
+    "rainy": {
+      "wide": "backgrounds/wide_1920x1080/bg_rainy_city_1920x1080.png",
+      "portrait": "backgrounds/portrait_1080x1920/bg_rainy_city_1080x1920.png",
+      "source_thumbnail": "backgrounds/source_thumbnails/concept_thumb_rainy.png"
+    },
+    "storm": {
+      "wide": "backgrounds/wide_1920x1080/bg_storm_city_1920x1080.png",
+      "portrait": "backgrounds/portrait_1080x1920/bg_storm_city_1080x1920.png",
+      "source_thumbnail": "backgrounds/source_thumbnails/concept_thumb_storm.png"
+    },
+    "old_time": {
+      "wide": "backgrounds/wide_1920x1080/bg_old_time_city_1920x1080.png",
+      "portrait": "backgrounds/portrait_1080x1920/bg_old_time_city_1080x1920.png",
+      "source_thumbnail": "backgrounds/source_thumbnails/concept_thumb_old_time.png"
+    },
+    "future": {
+      "wide": "backgrounds/wide_1920x1080/bg_future_city_1920x1080.png",
+      "portrait": "backgrounds/portrait_1080x1920/bg_future_city_1080x1920.png",
+      "source_thumbnail": "backgrounds/source_thumbnails/concept_thumb_future.png"
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "board_reference_resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "board_inner_rect_portrait": {
+    "x": 105,
+    "y": 320,
+    "width": 770,
+    "height": 1090
+  },
+  "danger_line_y": 330,
+  "game_over_hold_seconds": 2.5,
+  "gravity": 1.0,
+  "global_restitution": 0.34,
+  "global_friction": 0.48,
+  "merge_rule": "When two bodies with same level collide and neither is cooling down, remove both and spawn one body of level+1 at midpoint. Add brief merge cooldown of 0.2 sec to prevent cascading jitter merges.",
+  "spawn_distribution": {
+    "dust_cloud": 0.5,
+    "pebble": 0.28,
+    "asteroid": 0.16,
+    "moon": 0.06
+  },
+  "merge_chain": [
+    {
+      "id": "dust_cloud",
+      "display_name": "Dust Cloud",
+      "level": 0,
+      "radius_px_at_1080p": 24,
+      "mass": 0.75,
+      "score": 1,
+      "sprite": "sprites/merge_levels/v2/dust_cloud.png",
+      "icon": "ui/icons/v2/dust_cloud_icon_128.png",
+      "sound_spawn": "audio/sfx/sfx_dust_spawn.wav"
+    },
+    {
+      "id": "pebble",
+      "display_name": "Pebble",
+      "level": 1,
+      "radius_px_at_1080p": 34,
+      "mass": 1.15,
+      "score": 3,
+      "sprite": "sprites/merge_levels/v2/pebble.png",
+      "icon": "ui/icons/v2/pebble_icon_128.png",
+      "sound_spawn": "audio/sfx/sfx_pebble_plink.wav"
+    },
+    {
+      "id": "asteroid",
+      "display_name": "Asteroid",
+      "level": 2,
+      "radius_px_at_1080p": 48,
+      "mass": 1.75,
+      "score": 6,
+      "sprite": "sprites/merge_levels/v2/asteroid.png",
+      "icon": "ui/icons/v2/asteroid_icon_128.png",
+      "sound_spawn": "audio/sfx/sfx_asteroid_thud.wav"
+    },
+    {
+      "id": "moon",
+      "display_name": "Moon",
+      "level": 3,
+      "radius_px_at_1080p": 66,
+      "mass": 2.45,
+      "score": 10,
+      "sprite": "sprites/merge_levels/v2/moon.png",
+      "icon": "ui/icons/v2/moon_icon_128.png",
+      "sound_spawn": "audio/sfx/sfx_moon_bonk.wav"
+    },
+    {
+      "id": "rocky_planet",
+      "display_name": "Rocky Planet",
+      "level": 4,
+      "radius_px_at_1080p": 88,
+      "mass": 3.5,
+      "score": 15,
+      "sprite": "sprites/merge_levels/v2/rocky_planet.png",
+      "icon": "ui/icons/v2/rocky_planet_icon_128.png",
+      "sound_spawn": "audio/sfx/sfx_asteroid_thud.wav"
+    },
+    {
+      "id": "gas_giant",
+      "display_name": "Gas Giant",
+      "level": 5,
+      "radius_px_at_1080p": 114,
+      "mass": 4.8,
+      "score": 21,
+      "sprite": "sprites/merge_levels/v2/gas_giant.png",
+      "icon": "ui/icons/v2/gas_giant_icon_128.png",
+      "sound_spawn": "audio/sfx/sfx_gas_giant_whoosh.wav"
+    },
+    {
+      "id": "star",
+      "display_name": "Star",
+      "level": 6,
+      "radius_px_at_1080p": 144,
+      "mass": 6.2,
+      "score": 28,
+      "sprite": "sprites/merge_levels/v2/star.png",
+      "icon": "ui/icons/v2/star_icon_128.png",
+      "sound_spawn": "audio/sfx/sfx_star_ignite.wav"
+    },
+    {
+      "id": "black_hole",
+      "display_name": "Black Hole",
+      "level": 7,
+      "radius_px_at_1080p": 194,
+      "mass": 8.8,
+      "score": 36,
+      "sprite": "sprites/merge_levels/v2/black_hole.png",
+      "icon": "ui/icons/v2/black_hole_icon_128.png",
+      "sound_spawn": "audio/sfx/sfx_black_hole_warp.wav"
+    },
+    {
+      "id": "big_bang",
+      "display_name": "Big Bang",
+      "level": 8,
+      "radius_px_at_1080p": 230,
+      "mass": 11.6,
+      "score": 55,
+      "sprite": "sprites/merge_levels/v2/big_bang.png",
+      "icon": "ui/icons/v2/big_bang_icon_128.png",
+      "sound_spawn": "audio/sfx/sfx_new_record.wav"
+    }
+  ]
+}

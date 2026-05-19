@@ -1,0 +1,46 @@
+{
+  "portrait_reference_resolution": {
+    "w": 1080,
+    "h": 1920
+  },
+  "board_rect": {
+    "x": 160,
+    "y": 300,
+    "w": 720,
+    "h": 1000
+  },
+  "lose_line_y": 455,
+  "next_piece_slot": {
+    "x": 80,
+    "y": 1420,
+    "w": 220,
+    "h": 220
+  },
+  "top_bar": {
+    "x": 190,
+    "y": 70,
+    "w": 700,
+    "h": 170
+  },
+  "right_chain_panel_optional": {
+    "x": 760,
+    "y": 250,
+    "w": 300,
+    "h": 1120
+  },
+  "buttons": {
+    "pause": {
+      "x": 40,
+      "y": 70,
+      "w": 112,
+      "h": 112
+    },
+    "settings": {
+      "x": 928,
+      "y": 70,
+      "w": 112,
+      "h": 112
+    }
+  },
+  "safe_area_notes": "Use source art as style reference; UI panel assets include transparent outside edges only. Glass board center is intentionally transparent."
+}

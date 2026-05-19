@@ -1,0 +1,60 @@
+{
+  "target": "portrait mobile 1080x1920",
+  "background": "backgrounds/gameplay_bg_portrait_1080x1920.png",
+  "game_board_frame": {
+    "asset": "ui/panels/game_board_frame_900x1100.png",
+    "position": {
+      "x": 90,
+      "y": 280
+    },
+    "size": {
+      "w": 900,
+      "h": 1100
+    }
+  },
+  "wood_base": {
+    "asset": "ui/panels/wood_base_900x210.png",
+    "position": {
+      "x": 90,
+      "y": 1290
+    },
+    "size": {
+      "w": 900,
+      "h": 210
+    }
+  },
+  "top_score_bar": {
+    "asset": "ui/panels/top_score_bar_720x180.png",
+    "position": {
+      "x": 180,
+      "y": 70
+    }
+  },
+  "next_piece_slot": {
+    "asset": "ui/panels/next_piece_slot_230x260.png",
+    "position": {
+      "x": 810,
+      "y": 100
+    }
+  },
+  "right_chain_panel_optional_landscape": {
+    "asset": "ui/panels/right_merge_chain_panel_560x1040.png"
+  },
+  "buttons": {
+    "pause": {
+      "asset": "ui/buttons/button_pause_192.png",
+      "position": {
+        "x": 40,
+        "y": 68
+      }
+    },
+    "settings": {
+      "asset": "ui/buttons/button_settings_192.png",
+      "position": {
+        "x": 858,
+        "y": 68
+      }
+    }
+  },
+  "safe_area_note": "Keep score and pause controls inside platform safe-area insets. Text should be rendered in-engine for localization. Do not rely on rasterized text except title logo."
+}

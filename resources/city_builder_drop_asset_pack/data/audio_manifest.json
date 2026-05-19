@@ -1,0 +1,26 @@
+{
+  "sfx": {
+    "sfx_ui_click": "audio/sfx/sfx_ui_click.wav",
+    "sfx_building_drop": "audio/sfx/sfx_building_drop.wav",
+    "sfx_building_bounce": "audio/sfx/sfx_building_bounce.wav",
+    "sfx_merge_small": "audio/sfx/sfx_merge_small.wav",
+    "sfx_merge_big": "audio/sfx/sfx_merge_big.wav",
+    "sfx_crane_winch": "audio/sfx/sfx_crane_winch.wav",
+    "sfx_traffic_horn": "audio/sfx/sfx_traffic_horn.wav",
+    "sfx_warning_overheight": "audio/sfx/sfx_warning_overheight.wav",
+    "sfx_game_over": "audio/sfx/sfx_game_over.wav",
+    "sfx_new_record": "audio/sfx/sfx_new_record.wav",
+    "sfx_score_tick": "audio/sfx/sfx_score_tick.wav",
+    "sfx_upgrade_ding": "audio/sfx/sfx_upgrade_ding.wav"
+  },
+  "music": {
+    "modern_loop": "audio/music/music_city_builder_modern_loop_16s.wav",
+    "old_time_loop": "audio/music/music_city_builder_old_time_loop_16s.wav",
+    "future_loop": "audio/music/music_city_builder_future_loop_16s.wav",
+    "city_day_ambience": "audio/music/ambience_city_day_loop_12s.wav",
+    "city_rain_ambience": "audio/music/ambience_city_rain_loop_12s.wav",
+    "city_future_ambience": "audio/music/ambience_city_future_loop_12s.wav",
+    "city_old_time_ambience": "audio/music/ambience_city_old_time_loop_12s.wav"
+  },
+  "note": "Audio files are procedural prototype WAVs intended for implementation handoff and timing. Replace or master for final commercial release."
+}

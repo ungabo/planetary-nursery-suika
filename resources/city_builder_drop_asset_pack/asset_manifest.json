@@ -1,0 +1,1296 @@
+{
+  "asset_pack": "city_builder_drop",
+  "file_count": 258,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1983,
+      "sha256_16": "6de254b8e3bfc1c3"
+    },
+    {
+      "path": "asset_manifest.json",
+      "bytes": 34606,
+      "sha256_16": "59fcafc11a42bb14"
+    },
+    {
+      "path": "atlases/buildings_future_atlas_4x2.json",
+      "bytes": 777,
+      "sha256_16": "124f03777bc64419"
+    },
+    {
+      "path": "atlases/buildings_future_atlas_4x2.png",
+      "bytes": 1761560,
+      "sha256_16": "1b0819c3b4c23f01"
+    },
+    {
+      "path": "atlases/buildings_modern_atlas_4x2.json",
+      "bytes": 777,
+      "sha256_16": "47d81d26c3cc39c3"
+    },
+    {
+      "path": "atlases/buildings_modern_atlas_4x2.png",
+      "bytes": 1703555,
+      "sha256_16": "8230bc54c6d4620c"
+    },
+    {
+      "path": "atlases/buildings_old_time_atlas_4x2.json",
+      "bytes": 779,
+      "sha256_16": "31cfefa00eb467c4"
+    },
+    {
+      "path": "atlases/buildings_old_time_atlas_4x2.png",
+      "bytes": 1568857,
+      "sha256_16": "93b794325963a2f8"
+    },
+    {
+      "path": "atlases/buttons_atlas_4x3.json",
+      "bytes": 897,
+      "sha256_16": "819686a18eed3802"
+    },
+    {
+      "path": "atlases/buttons_atlas_4x3.png",
+      "bytes": 24890,
+      "sha256_16": "2215f0399b6adf53"
+    },
+    {
+      "path": "atlases/props_atlas_4x3.json",
+      "bytes": 1172,
+      "sha256_16": "6ca260c56621e9df"
+    },
+    {
+      "path": "atlases/props_atlas_4x3.png",
+      "bytes": 479269,
+      "sha256_16": "4b084a6e6f8e68e7"
+    },
+    {
+      "path": "audio/music/ambience_city_day_loop_12s.wav",
+      "bytes": 2116844,
+      "sha256_16": "01575b500cf631aa"
+    },
+    {
+      "path": "audio/music/ambience_city_future_loop_12s.wav",
+      "bytes": 2116844,
+      "sha256_16": "29682c9b9f00dec3"
+    },
+    {
+      "path": "audio/music/ambience_city_old_time_loop_12s.wav",
+      "bytes": 2116844,
+      "sha256_16": "aff1b1875c68916a"
+    },
+    {
+      "path": "audio/music/ambience_city_rain_loop_12s.wav",
+      "bytes": 2116844,
+      "sha256_16": "087a8f60dfe9d127"
+    },
+    {
+      "path": "audio/music/music_city_builder_future_loop_16s.wav",
+      "bytes": 2822444,
+      "sha256_16": "09a8716eeac51cf6"
+    },
+    {
+      "path": "audio/music/music_city_builder_modern_loop_16s.wav",
+      "bytes": 2822444,
+      "sha256_16": "9eea02b32f5938bd"
+    },
+    {
+      "path": "audio/music/music_city_builder_old_time_loop_16s.wav",
+      "bytes": 2822444,
+      "sha256_16": "a9f736451b07fbab"
+    },
+    {
+      "path": "audio/sfx/sfx_building_bounce.wav",
+      "bytes": 31796,
+      "sha256_16": "c9f9fc64b47ad7a5"
+    },
+    {
+      "path": "audio/sfx/sfx_building_drop.wav",
+      "bytes": 63548,
+      "sha256_16": "e484976e138c1493"
+    },
+    {
+      "path": "audio/sfx/sfx_crane_winch.wav",
+      "bytes": 132344,
+      "sha256_16": "1c13e00065003c8c"
+    },
+    {
+      "path": "audio/sfx/sfx_game_over.wav",
+      "bytes": 211724,
+      "sha256_16": "6e90383adfa88226"
+    },
+    {
+      "path": "audio/sfx/sfx_merge_big.wav",
+      "bytes": 149984,
+      "sha256_16": "583384b023dde325"
+    },
+    {
+      "path": "audio/sfx/sfx_merge_small.wav",
+      "bytes": 91772,
+      "sha256_16": "306a1f5c6baaaa3b"
+    },
+    {
+      "path": "audio/sfx/sfx_new_record.wav",
+      "bytes": 176444,
+      "sha256_16": "11a0ed3d6f495f18"
+    },
+    {
+      "path": "audio/sfx/sfx_score_tick.wav",
+      "bytes": 14156,
+      "sha256_16": "cb4d877d5f2e2a2a"
+    },
+    {
+      "path": "audio/sfx/sfx_traffic_horn.wav",
+      "bytes": 70604,
+      "sha256_16": "87a0d0badf3372f2"
+    },
+    {
+      "path": "audio/sfx/sfx_ui_click.wav",
+      "bytes": 14156,
+      "sha256_16": "ceb73a2c245ebeac"
+    },
+    {
+      "path": "audio/sfx/sfx_upgrade_ding.wav",
+      "bytes": 97064,
+      "sha256_16": "f0e7b85bbbc0a117"
+    },
+    {
+      "path": "audio/sfx/sfx_warning_overheight.wav",
+      "bytes": 79424,
+      "sha256_16": "71c67976174cf477"
+    },
+    {
+      "path": "backgrounds/portrait_1080x1920/bg_day_city_1080x1920.png",
+      "bytes": 25419,
+      "sha256_16": "fb19ea8aa2acb043"
+    },
+    {
+      "path": "backgrounds/portrait_1080x1920/bg_future_city_1080x1920.png",
+      "bytes": 41304,
+      "sha256_16": "c29798c7d631aa9a"
+    },
+    {
+      "path": "backgrounds/portrait_1080x1920/bg_night_city_1080x1920.png",
+      "bytes": 24976,
+      "sha256_16": "3e21b3dd52ccd80f"
+    },
+    {
+      "path": "backgrounds/portrait_1080x1920/bg_old_time_city_1080x1920.png",
+      "bytes": 30865,
+      "sha256_16": "1f631d29ef34e507"
+    },
+    {
+      "path": "backgrounds/portrait_1080x1920/bg_rainy_city_1080x1920.png",
+      "bytes": 54554,
+      "sha256_16": "40ca0ffadf2d822e"
+    },
+    {
+      "path": "backgrounds/portrait_1080x1920/bg_storm_city_1080x1920.png",
+      "bytes": 57249,
+      "sha256_16": "227bc5cfa4b610ab"
+    },
+    {
+      "path": "backgrounds/portrait_1080x1920/bg_sunset_city_1080x1920.png",
+      "bytes": 28294,
+      "sha256_16": "a11e93301012aa26"
+    },
+    {
+      "path": "backgrounds/source_thumbnails/concept_thumb_day.png",
+      "bytes": 38179,
+      "sha256_16": "c49603f3ff46e79a"
+    },
+    {
+      "path": "backgrounds/source_thumbnails/concept_thumb_future.png",
+      "bytes": 41114,
+      "sha256_16": "d4d48e1fdf4ee501"
+    },
+    {
+      "path": "backgrounds/source_thumbnails/concept_thumb_night.png",
+      "bytes": 37377,
+      "sha256_16": "52e50122bc254506"
+    },
+    {
+      "path": "backgrounds/source_thumbnails/concept_thumb_old_time.png",
+      "bytes": 37665,
+      "sha256_16": "8560e2b55fe75afd"
+    },
+    {
+      "path": "backgrounds/source_thumbnails/concept_thumb_rainy.png",
+      "bytes": 31345,
+      "sha256_16": "03c921ee5d09f6d0"
+    },
+    {
+      "path": "backgrounds/source_thumbnails/concept_thumb_storm.png",
+      "bytes": 37021,
+      "sha256_16": "02e35cfa1206f0ec"
+    },
+    {
+      "path": "backgrounds/source_thumbnails/concept_thumb_sunset.png",
+      "bytes": 34964,
+      "sha256_16": "d69d13252e8e7763"
+    },
+    {
+      "path": "backgrounds/wide_1920x1080/bg_day_city_1920x1080.png",
+      "bytes": 31573,
+      "sha256_16": "00d76fdc065e6a56"
+    },
+    {
+      "path": "backgrounds/wide_1920x1080/bg_future_city_1920x1080.png",
+      "bytes": 46336,
+      "sha256_16": "a1306dfca055a541"
+    },
+    {
+      "path": "backgrounds/wide_1920x1080/bg_night_city_1920x1080.png",
+      "bytes": 27276,
+      "sha256_16": "35458f3a3e742839"
+    },
+    {
+      "path": "backgrounds/wide_1920x1080/bg_old_time_city_1920x1080.png",
+      "bytes": 33926,
+      "sha256_16": "0fff9784ad73aefb"
+    },
+    {
+      "path": "backgrounds/wide_1920x1080/bg_rainy_city_1920x1080.png",
+      "bytes": 65024,
+      "sha256_16": "4e6c05092f50c1ca"
+    },
+    {
+      "path": "backgrounds/wide_1920x1080/bg_storm_city_1920x1080.png",
+      "bytes": 64050,
+      "sha256_16": "b13c43ea63c524fa"
+    },
+    {
+      "path": "backgrounds/wide_1920x1080/bg_sunset_city_1920x1080.png",
+      "bytes": 36181,
+      "sha256_16": "86f36687667daef3"
+    },
+    {
+      "path": "data/animation_manifest.json",
+      "bytes": 558,
+      "sha256_16": "3d234bb84b4fc9e5"
+    },
+    {
+      "path": "data/asset_quality_report.json",
+      "bytes": 13262,
+      "sha256_16": "3f5cf16320f1625e"
+    },
+    {
+      "path": "data/audio_manifest.json",
+      "bytes": 1394,
+      "sha256_16": "d0b4502ca85c773c"
+    },
+    {
+      "path": "data/merge_chain_and_physics.json",
+      "bytes": 3925,
+      "sha256_16": "454ece9ab9b74f89"
+    },
+    {
+      "path": "data/theme_manifest.json",
+      "bytes": 2505,
+      "sha256_16": "c1df0d3cef7b0685"
+    },
+    {
+      "path": "data/ui_layout_portrait_1080x1920.json",
+      "bytes": 779,
+      "sha256_16": "ddf7321732291a8a"
+    },
+    {
+      "path": "docs/art_direction_notes.md",
+      "bytes": 949,
+      "sha256_16": "9cdf501cd588c98b"
+    },
+    {
+      "path": "docs/game_handoff_spec.md",
+      "bytes": 1441,
+      "sha256_16": "5d17d5a2e6841cd2"
+    },
+    {
+      "path": "docs/license_and_rights_notes.md",
+      "bytes": 408,
+      "sha256_16": "05a5090e3729eeb1"
+    },
+    {
+      "path": "docs/transparency_qa_notes.md",
+      "bytes": 460,
+      "sha256_16": "38b537ddf991df90"
+    },
+    {
+      "path": "effects/animations/dust_puff_frames/dust_puff_00.png",
+      "bytes": 11798,
+      "sha256_16": "24a30daccb7996c2"
+    },
+    {
+      "path": "effects/animations/dust_puff_frames/dust_puff_01.png",
+      "bytes": 14369,
+      "sha256_16": "7bb12865a4b5373c"
+    },
+    {
+      "path": "effects/animations/dust_puff_frames/dust_puff_02.png",
+      "bytes": 15978,
+      "sha256_16": "89649af45f3f8bac"
+    },
+    {
+      "path": "effects/animations/dust_puff_frames/dust_puff_03.png",
+      "bytes": 16760,
+      "sha256_16": "7b8eb74e758df4cc"
+    },
+    {
+      "path": "effects/animations/dust_puff_frames/dust_puff_04.png",
+      "bytes": 17209,
+      "sha256_16": "15488cd64d8020c2"
+    },
+    {
+      "path": "effects/animations/dust_puff_frames/dust_puff_05.png",
+      "bytes": 17191,
+      "sha256_16": "3aa47d6ef556760f"
+    },
+    {
+      "path": "effects/animations/dust_puff_frames/dust_puff_06.png",
+      "bytes": 21941,
+      "sha256_16": "c317c3d782f9e1a1"
+    },
+    {
+      "path": "effects/animations/dust_puff_frames/dust_puff_07.png",
+      "bytes": 24250,
+      "sha256_16": "ea36b4a0eca2d7fe"
+    },
+    {
+      "path": "effects/animations/dust_puff_frames/dust_puff_08.png",
+      "bytes": 20707,
+      "sha256_16": "49f82d41269eb8e9"
+    },
+    {
+      "path": "effects/animations/dust_puff_frames/dust_puff_09.png",
+      "bytes": 17481,
+      "sha256_16": "fcec7cc60a98c35b"
+    },
+    {
+      "path": "effects/animations/dust_puff_sheet_5x2.png",
+      "bytes": 306880,
+      "sha256_16": "25bbdd17fb460483"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_00.png",
+      "bytes": 5658,
+      "sha256_16": "05042c183800e57b"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_01.png",
+      "bytes": 9463,
+      "sha256_16": "a146c6746c5bf7c6"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_02.png",
+      "bytes": 11704,
+      "sha256_16": "3665690163189cc2"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_03.png",
+      "bytes": 13575,
+      "sha256_16": "a7a6dfe7edbc435e"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_04.png",
+      "bytes": 14018,
+      "sha256_16": "5e8ddb6fd2a06dd3"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_05.png",
+      "bytes": 14636,
+      "sha256_16": "1ce23a9eb10162c9"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_06.png",
+      "bytes": 15563,
+      "sha256_16": "85ab4cc59e69a726"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_07.png",
+      "bytes": 16312,
+      "sha256_16": "1fbe4559a342dec1"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_08.png",
+      "bytes": 15299,
+      "sha256_16": "44add0355b3e3a52"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_09.png",
+      "bytes": 8048,
+      "sha256_16": "2a29dd2e886bb23f"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_10.png",
+      "bytes": 6891,
+      "sha256_16": "6e1a28bb033b29d9"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_11.png",
+      "bytes": 7931,
+      "sha256_16": "75e6a9744320fb3b"
+    },
+    {
+      "path": "effects/animations/merge_burst_sheet_4x3.png",
+      "bytes": 393904,
+      "sha256_16": "91992d60a20d78a4"
+    },
+    {
+      "path": "effects/animations/warning_flash_frames/warning_flash_00.png",
+      "bytes": 1596,
+      "sha256_16": "d681dfab1ea6e4c5"
+    },
+    {
+      "path": "effects/animations/warning_flash_frames/warning_flash_01.png",
+      "bytes": 1591,
+      "sha256_16": "4ba94f54ec0155bd"
+    },
+    {
+      "path": "effects/animations/warning_flash_frames/warning_flash_02.png",
+      "bytes": 1583,
+      "sha256_16": "65992f7d6e299f17"
+    },
+    {
+      "path": "effects/animations/warning_flash_frames/warning_flash_03.png",
+      "bytes": 1591,
+      "sha256_16": "4ba94f54ec0155bd"
+    },
+    {
+      "path": "effects/animations/warning_flash_frames/warning_flash_04.png",
+      "bytes": 1596,
+      "sha256_16": "d681dfab1ea6e4c5"
+    },
+    {
+      "path": "effects/animations/warning_flash_frames/warning_flash_05.png",
+      "bytes": 1591,
+      "sha256_16": "4ba94f54ec0155bd"
+    },
+    {
+      "path": "effects/animations/warning_flash_frames/warning_flash_06.png",
+      "bytes": 1583,
+      "sha256_16": "65992f7d6e299f17"
+    },
+    {
+      "path": "effects/animations/warning_flash_frames/warning_flash_07.png",
+      "bytes": 1591,
+      "sha256_16": "4ba94f54ec0155bd"
+    },
+    {
+      "path": "effects/animations/warning_flash_sheet_4x2.png",
+      "bytes": 33496,
+      "sha256_16": "10aa8e715c96a074"
+    },
+    {
+      "path": "effects/drop_guide_dashed_line_96x900.png",
+      "bytes": 2225,
+      "sha256_16": "87ea570bee9aa343"
+    },
+    {
+      "path": "effects/merge_text_effect.png",
+      "bytes": 8094,
+      "sha256_16": "561d0e26b98e4759"
+    },
+    {
+      "path": "effects/particles/smoke_puff_01.png",
+      "bytes": 7599,
+      "sha256_16": "bbbe2ee9f80534ab"
+    },
+    {
+      "path": "effects/particles/smoke_puff_02.png",
+      "bytes": 10368,
+      "sha256_16": "fff32a52dd511e01"
+    },
+    {
+      "path": "effects/particles/smoke_puff_03.png",
+      "bytes": 14405,
+      "sha256_16": "d06b33dd312111e0"
+    },
+    {
+      "path": "effects/particles/smoke_puff_04.png",
+      "bytes": 16995,
+      "sha256_16": "e99207a681a6fa2b"
+    },
+    {
+      "path": "effects/particles/sparkle_01_128.png",
+      "bytes": 2513,
+      "sha256_16": "8006318ecf3fde64"
+    },
+    {
+      "path": "effects/particles/sparkle_01_64.png",
+      "bytes": 1300,
+      "sha256_16": "fbe209f9be166b85"
+    },
+    {
+      "path": "effects/particles/sparkle_01_96.png",
+      "bytes": 1963,
+      "sha256_16": "4d34afe3ee0afa65"
+    },
+    {
+      "path": "effects/particles/sparkle_02_128.png",
+      "bytes": 2516,
+      "sha256_16": "e40aa5b50e45695f"
+    },
+    {
+      "path": "effects/particles/sparkle_02_64.png",
+      "bytes": 1302,
+      "sha256_16": "c3bd6337dc7098ca"
+    },
+    {
+      "path": "effects/particles/sparkle_02_96.png",
+      "bytes": 1967,
+      "sha256_16": "5a37c40229f292a7"
+    },
+    {
+      "path": "effects/particles/sparkle_03_128.png",
+      "bytes": 2586,
+      "sha256_16": "bffb1399c90e3198"
+    },
+    {
+      "path": "effects/particles/sparkle_03_64.png",
+      "bytes": 1348,
+      "sha256_16": "af9c6018aa60d17c"
+    },
+    {
+      "path": "effects/particles/sparkle_03_96.png",
+      "bytes": 2022,
+      "sha256_16": "2edc88751d5ecf64"
+    },
+    {
+      "path": "effects/particles/sparkle_04_128.png",
+      "bytes": 2551,
+      "sha256_16": "cd21de2a0b1f859c"
+    },
+    {
+      "path": "effects/particles/sparkle_04_64.png",
+      "bytes": 1312,
+      "sha256_16": "e97abe3607bc87cf"
+    },
+    {
+      "path": "effects/particles/sparkle_04_96.png",
+      "bytes": 1992,
+      "sha256_16": "5ae40fb8f347aee7"
+    },
+    {
+      "path": "effects/particles/sparkle_05_128.png",
+      "bytes": 2538,
+      "sha256_16": "79860a9951403ac3"
+    },
+    {
+      "path": "effects/particles/sparkle_05_64.png",
+      "bytes": 1301,
+      "sha256_16": "07aa1def1612a565"
+    },
+    {
+      "path": "effects/particles/sparkle_05_96.png",
+      "bytes": 1978,
+      "sha256_16": "6cdc092fddc3dc38"
+    },
+    {
+      "path": "preview_contact_sheet.png",
+      "bytes": 1266021,
+      "sha256_16": "d28611b147d29bb5"
+    },
+    {
+      "path": "references/raw_crops/buildings/apartment_raw_crop_from_generated_sheet.png",
+      "bytes": 20540,
+      "sha256_16": "b692cfd6a879969b"
+    },
+    {
+      "path": "references/raw_crops/buildings/district_raw_crop_from_generated_sheet.png",
+      "bytes": 26233,
+      "sha256_16": "b67c105e0b5165b1"
+    },
+    {
+      "path": "references/raw_crops/buildings/house_raw_crop_from_generated_sheet.png",
+      "bytes": 14591,
+      "sha256_16": "1118dc89629dde86"
+    },
+    {
+      "path": "references/raw_crops/buildings/megacity_raw_crop_from_generated_sheet.png",
+      "bytes": 53411,
+      "sha256_16": "6467bbea35533bc3"
+    },
+    {
+      "path": "references/raw_crops/buildings/metropolis_raw_crop_from_generated_sheet.png",
+      "bytes": 59194,
+      "sha256_16": "efe244774919fe3c"
+    },
+    {
+      "path": "references/raw_crops/buildings/shack_raw_crop_from_generated_sheet.png",
+      "bytes": 19610,
+      "sha256_16": "799da556919fb063"
+    },
+    {
+      "path": "references/raw_crops/buildings/skyscraper_raw_crop_from_generated_sheet.png",
+      "bytes": 18880,
+      "sha256_16": "bf1ecdd4dda986c6"
+    },
+    {
+      "path": "references/raw_crops/buildings/tent_raw_crop_from_generated_sheet.png",
+      "bytes": 15934,
+      "sha256_16": "9dd12b37238a3cfb"
+    },
+    {
+      "path": "references/raw_crops/ui_props/blank_dark_panel_raw_crop.png",
+      "bytes": 9025,
+      "sha256_16": "ca3a54d289ec3f05"
+    },
+    {
+      "path": "references/raw_crops/ui_props/blank_small_button_raw_crop.png",
+      "bytes": 5681,
+      "sha256_16": "193a27be42e02ebe"
+    },
+    {
+      "path": "references/raw_crops/ui_props/blank_wood_sign_raw_crop.png",
+      "bytes": 2918,
+      "sha256_16": "08c4252dcc48858f"
+    },
+    {
+      "path": "references/raw_crops/ui_props/blimp_raw_crop.png",
+      "bytes": 5998,
+      "sha256_16": "4a380fedcbeae698"
+    },
+    {
+      "path": "references/raw_crops/ui_props/clipboard_blank_raw_crop.png",
+      "bytes": 8154,
+      "sha256_16": "c0113ea85b9868a9"
+    },
+    {
+      "path": "references/raw_crops/ui_props/coffee_mug_raw_crop.png",
+      "bytes": 7355,
+      "sha256_16": "199c8640c5784b90"
+    },
+    {
+      "path": "references/raw_crops/ui_props/construction_crane_raw_crop.png",
+      "bytes": 12349,
+      "sha256_16": "c015570ace07d802"
+    },
+    {
+      "path": "references/raw_crops/ui_props/hazard_bar_raw_crop.png",
+      "bytes": 14320,
+      "sha256_16": "a8aa83fde5e08063"
+    },
+    {
+      "path": "references/raw_crops/ui_props/helicopter_raw_crop.png",
+      "bytes": 6731,
+      "sha256_16": "afefe2192b06c622"
+    },
+    {
+      "path": "references/raw_crops/ui_props/logo_city_builder_drop_raw_crop.png",
+      "bytes": 10326,
+      "sha256_16": "989f252d50f21570"
+    },
+    {
+      "path": "references/raw_crops/ui_props/mayor_cheer_raw_crop.png",
+      "bytes": 39565,
+      "sha256_16": "cce56c4d2b621206"
+    },
+    {
+      "path": "references/raw_crops/ui_props/mayor_clipboard_raw_crop.png",
+      "bytes": 37023,
+      "sha256_16": "96c553e783a8ace6"
+    },
+    {
+      "path": "references/raw_crops/ui_props/pigeon_raw_crop.png",
+      "bytes": 3972,
+      "sha256_16": "3eba98cf158ce2fe"
+    },
+    {
+      "path": "references/raw_crops/ui_props/red_panic_button_raw_crop.png",
+      "bytes": 3957,
+      "sha256_16": "9e23ecc594623e7b"
+    },
+    {
+      "path": "references/raw_crops/ui_props/sticky_density_is_fun_raw_crop.png",
+      "bytes": 8420,
+      "sha256_16": "8520738635edce57"
+    },
+    {
+      "path": "references/raw_crops/ui_props/sticky_if_it_fits_raw_crop.png",
+      "bytes": 8006,
+      "sha256_16": "fce4394105d690b8"
+    },
+    {
+      "path": "references/raw_crops/ui_props/sticky_more_roads_raw_crop.png",
+      "bytes": 9010,
+      "sha256_16": "994d0e3acc85c0c5"
+    },
+    {
+      "path": "references/raw_crops/ui_props/traffic_cone_raw_crop.png",
+      "bytes": 5588,
+      "sha256_16": "9387c62f997aab48"
+    },
+    {
+      "path": "references/source_concepts/concept_01_vertical_stack.png",
+      "bytes": 3650398,
+      "sha256_16": "ad4592d2cee450bd"
+    },
+    {
+      "path": "references/source_concepts/concept_02_chain_panel.png",
+      "bytes": 3514923,
+      "sha256_16": "d36d543b047799de"
+    },
+    {
+      "path": "references/source_concepts/generated_asset_sheet.png",
+      "bytes": 2608899,
+      "sha256_16": "b54a4c4687ae6d19"
+    },
+    {
+      "path": "sprites/buildings/future/apartment.png",
+      "bytes": 241320,
+      "sha256_16": "603da695b0913c16"
+    },
+    {
+      "path": "sprites/buildings/future/apartment_256.png",
+      "bytes": 83294,
+      "sha256_16": "0369e78371c12156"
+    },
+    {
+      "path": "sprites/buildings/future/district.png",
+      "bytes": 242527,
+      "sha256_16": "eb6167c8bef8f969"
+    },
+    {
+      "path": "sprites/buildings/future/district_256.png",
+      "bytes": 81300,
+      "sha256_16": "148280715653fa99"
+    },
+    {
+      "path": "sprites/buildings/future/house.png",
+      "bytes": 210350,
+      "sha256_16": "dde3f7b52604ee7c"
+    },
+    {
+      "path": "sprites/buildings/future/house_256.png",
+      "bytes": 74767,
+      "sha256_16": "5000af37b091193e"
+    },
+    {
+      "path": "sprites/buildings/future/megacity.png",
+      "bytes": 250210,
+      "sha256_16": "d09938decb84f69e"
+    },
+    {
+      "path": "sprites/buildings/future/megacity_256.png",
+      "bytes": 80547,
+      "sha256_16": "0cf0cd85ca8fdab8"
+    },
+    {
+      "path": "sprites/buildings/future/metropolis.png",
+      "bytes": 243155,
+      "sha256_16": "958584550575191c"
+    },
+    {
+      "path": "sprites/buildings/future/metropolis_256.png",
+      "bytes": 78835,
+      "sha256_16": "4e7d022da144bcba"
+    },
+    {
+      "path": "sprites/buildings/future/shack.png",
+      "bytes": 217803,
+      "sha256_16": "5b22ed4f346b0e43"
+    },
+    {
+      "path": "sprites/buildings/future/shack_256.png",
+      "bytes": 74033,
+      "sha256_16": "d409d31675f2d1d0"
+    },
+    {
+      "path": "sprites/buildings/future/skyscraper.png",
+      "bytes": 175018,
+      "sha256_16": "86a0a5a6f6204522"
+    },
+    {
+      "path": "sprites/buildings/future/skyscraper_256.png",
+      "bytes": 62324,
+      "sha256_16": "3a2ef90c287e5c47"
+    },
+    {
+      "path": "sprites/buildings/future/tent.png",
+      "bytes": 156594,
+      "sha256_16": "14a5fdda714cc509"
+    },
+    {
+      "path": "sprites/buildings/future/tent_256.png",
+      "bytes": 54442,
+      "sha256_16": "119e4f995edee970"
+    },
+    {
+      "path": "sprites/buildings/modern/apartment.png",
+      "bytes": 232258,
+      "sha256_16": "782b7a712f27862d"
+    },
+    {
+      "path": "sprites/buildings/modern/apartment_256.png",
+      "bytes": 80454,
+      "sha256_16": "c66e5bc95903eb58"
+    },
+    {
+      "path": "sprites/buildings/modern/district.png",
+      "bytes": 236376,
+      "sha256_16": "e2f6165e7bae919b"
+    },
+    {
+      "path": "sprites/buildings/modern/district_256.png",
+      "bytes": 78911,
+      "sha256_16": "c07b5fbc1a171e22"
+    },
+    {
+      "path": "sprites/buildings/modern/house.png",
+      "bytes": 205588,
+      "sha256_16": "c079bb7bf17ab388"
+    },
+    {
+      "path": "sprites/buildings/modern/house_256.png",
+      "bytes": 73015,
+      "sha256_16": "33b61d6dbefa4a34"
+    },
+    {
+      "path": "sprites/buildings/modern/megacity.png",
+      "bytes": 242030,
+      "sha256_16": "04a79ad6957146b3"
+    },
+    {
+      "path": "sprites/buildings/modern/megacity_256.png",
+      "bytes": 77764,
+      "sha256_16": "53f9fd4105da86da"
+    },
+    {
+      "path": "sprites/buildings/modern/metropolis.png",
+      "bytes": 238009,
+      "sha256_16": "e5ed6001ea1dc821"
+    },
+    {
+      "path": "sprites/buildings/modern/metropolis_256.png",
+      "bytes": 76773,
+      "sha256_16": "f3686ecfde645ee7"
+    },
+    {
+      "path": "sprites/buildings/modern/shack.png",
+      "bytes": 207197,
+      "sha256_16": "ce02c6b6a1d60e96"
+    },
+    {
+      "path": "sprites/buildings/modern/shack_256.png",
+      "bytes": 70700,
+      "sha256_16": "4a4b167aa2522e2b"
+    },
+    {
+      "path": "sprites/buildings/modern/skyscraper.png",
+      "bytes": 170639,
+      "sha256_16": "48e657789ae2fbf9"
+    },
+    {
+      "path": "sprites/buildings/modern/skyscraper_256.png",
+      "bytes": 60940,
+      "sha256_16": "ffe7a2ec003440ea"
+    },
+    {
+      "path": "sprites/buildings/modern/tent.png",
+      "bytes": 147368,
+      "sha256_16": "e1fbf4171ab27ecd"
+    },
+    {
+      "path": "sprites/buildings/modern/tent_256.png",
+      "bytes": 51054,
+      "sha256_16": "065239010f0d95ad"
+    },
+    {
+      "path": "sprites/buildings/old_time/apartment.png",
+      "bytes": 208138,
+      "sha256_16": "0aeb946502243a8b"
+    },
+    {
+      "path": "sprites/buildings/old_time/apartment_256.png",
+      "bytes": 74961,
+      "sha256_16": "a05bd200704f43ba"
+    },
+    {
+      "path": "sprites/buildings/old_time/district.png",
+      "bytes": 214932,
+      "sha256_16": "9220c200d92cefb6"
+    },
+    {
+      "path": "sprites/buildings/old_time/district_256.png",
+      "bytes": 75088,
+      "sha256_16": "4f0da1a401818eb9"
+    },
+    {
+      "path": "sprites/buildings/old_time/house.png",
+      "bytes": 189463,
+      "sha256_16": "27b4f3fb616f83c5"
+    },
+    {
+      "path": "sprites/buildings/old_time/house_256.png",
+      "bytes": 69022,
+      "sha256_16": "0b5fa5493a083a8c"
+    },
+    {
+      "path": "sprites/buildings/old_time/megacity.png",
+      "bytes": 225235,
+      "sha256_16": "ec4ac3cc556af5c6"
+    },
+    {
+      "path": "sprites/buildings/old_time/megacity_256.png",
+      "bytes": 75480,
+      "sha256_16": "013697c949866882"
+    },
+    {
+      "path": "sprites/buildings/old_time/metropolis.png",
+      "bytes": 219806,
+      "sha256_16": "88c32594dde93e89"
+    },
+    {
+      "path": "sprites/buildings/old_time/metropolis_256.png",
+      "bytes": 73407,
+      "sha256_16": "94b3de7273662653"
+    },
+    {
+      "path": "sprites/buildings/old_time/shack.png",
+      "bytes": 189698,
+      "sha256_16": "83097d4c03e644b0"
+    },
+    {
+      "path": "sprites/buildings/old_time/shack_256.png",
+      "bytes": 67122,
+      "sha256_16": "ec5a270eee9baf47"
+    },
+    {
+      "path": "sprites/buildings/old_time/skyscraper.png",
+      "bytes": 155314,
+      "sha256_16": "9f0dc6959ac2225f"
+    },
+    {
+      "path": "sprites/buildings/old_time/skyscraper_256.png",
+      "bytes": 57245,
+      "sha256_16": "f482cd43772840e5"
+    },
+    {
+      "path": "sprites/buildings/old_time/tent.png",
+      "bytes": 139859,
+      "sha256_16": "dead3b7d74f6f6f6"
+    },
+    {
+      "path": "sprites/buildings/old_time/tent_256.png",
+      "bytes": 49234,
+      "sha256_16": "e1f2ec3bbe9c21f9"
+    },
+    {
+      "path": "sprites/buildings/source_extracted/apartment_source_extracted.png",
+      "bytes": 17594,
+      "sha256_16": "e0c419c592431140"
+    },
+    {
+      "path": "sprites/buildings/source_extracted/district_source_extracted.png",
+      "bytes": 27224,
+      "sha256_16": "c59cac649abd5d40"
+    },
+    {
+      "path": "sprites/buildings/source_extracted/house_source_extracted.png",
+      "bytes": 13057,
+      "sha256_16": "7b023c991e08d587"
+    },
+    {
+      "path": "sprites/buildings/source_extracted/megacity_source_extracted.png",
+      "bytes": 53811,
+      "sha256_16": "94d673cfe0c09a73"
+    },
+    {
+      "path": "sprites/buildings/source_extracted/metropolis_source_extracted.png",
+      "bytes": 48265,
+      "sha256_16": "ed8b52abd6ece9bd"
+    },
+    {
+      "path": "sprites/buildings/source_extracted/shack_source_extracted.png",
+      "bytes": 17490,
+      "sha256_16": "5fdb0a28237a962f"
+    },
+    {
+      "path": "sprites/buildings/source_extracted/skyscraper_source_extracted.png",
+      "bytes": 13656,
+      "sha256_16": "0beee8afe52d0732"
+    },
+    {
+      "path": "sprites/buildings/source_extracted/tent_source_extracted.png",
+      "bytes": 12363,
+      "sha256_16": "86727ed988857cec"
+    },
+    {
+      "path": "sprites/characters/mayor_cheer.png",
+      "bytes": 34108,
+      "sha256_16": "38d8b3d8b5ce02b8"
+    },
+    {
+      "path": "sprites/characters/mayor_cheer_512.png",
+      "bytes": 231294,
+      "sha256_16": "eb84c6624c967b4d"
+    },
+    {
+      "path": "sprites/characters/mayor_clipboard.png",
+      "bytes": 29682,
+      "sha256_16": "d8789c2b2dac7b8b"
+    },
+    {
+      "path": "sprites/characters/mayor_clipboard_512.png",
+      "bytes": 173937,
+      "sha256_16": "43ac230c6e669019"
+    },
+    {
+      "path": "sprites/props/blank_dark_panel.png",
+      "bytes": 5646,
+      "sha256_16": "615a6c066a79b222"
+    },
+    {
+      "path": "sprites/props/blank_dark_panel_512.png",
+      "bytes": 30544,
+      "sha256_16": "7fe2e94393006ec2"
+    },
+    {
+      "path": "sprites/props/blank_small_button.png",
+      "bytes": 5685,
+      "sha256_16": "5b1f7ff00f189445"
+    },
+    {
+      "path": "sprites/props/blank_small_button_512.png",
+      "bytes": 92825,
+      "sha256_16": "d6c9098c11ec917f"
+    },
+    {
+      "path": "sprites/props/blank_wood_sign.png",
+      "bytes": 3170,
+      "sha256_16": "f8022d9d827555e5"
+    },
+    {
+      "path": "sprites/props/blank_wood_sign_512.png",
+      "bytes": 61235,
+      "sha256_16": "168a51ccdc8c2805"
+    },
+    {
+      "path": "sprites/props/blimp.png",
+      "bytes": 6124,
+      "sha256_16": "cff393d08537e090"
+    },
+    {
+      "path": "sprites/props/blimp_512.png",
+      "bytes": 121838,
+      "sha256_16": "326d5eefb6c98e10"
+    },
+    {
+      "path": "sprites/props/clipboard_blank.png",
+      "bytes": 9129,
+      "sha256_16": "131eaacec5139da0"
+    },
+    {
+      "path": "sprites/props/clipboard_blank_512.png",
+      "bytes": 114352,
+      "sha256_16": "7b732d93913418cc"
+    },
+    {
+      "path": "sprites/props/coffee_mug.png",
+      "bytes": 8087,
+      "sha256_16": "6c0d76fb4ecd46dc"
+    },
+    {
+      "path": "sprites/props/coffee_mug_512.png",
+      "bytes": 181426,
+      "sha256_16": "a65eac7c8155b609"
+    },
+    {
+      "path": "sprites/props/construction_crane.png",
+      "bytes": 12595,
+      "sha256_16": "d88fd97afc111d29"
+    },
+    {
+      "path": "sprites/props/construction_crane_512.png",
+      "bytes": 154163,
+      "sha256_16": "0df66f650c60853f"
+    },
+    {
+      "path": "sprites/props/hazard_bar.png",
+      "bytes": 13721,
+      "sha256_16": "5a3eefb2e937df47"
+    },
+    {
+      "path": "sprites/props/hazard_bar_512.png",
+      "bytes": 47371,
+      "sha256_16": "d77a98e7b612afaf"
+    },
+    {
+      "path": "sprites/props/helicopter.png",
+      "bytes": 6826,
+      "sha256_16": "9cfe410b37a599cf"
+    },
+    {
+      "path": "sprites/props/helicopter_512.png",
+      "bytes": 117931,
+      "sha256_16": "00822ec8186923cc"
+    },
+    {
+      "path": "sprites/props/pigeon.png",
+      "bytes": 3038,
+      "sha256_16": "083e450375e2f68d"
+    },
+    {
+      "path": "sprites/props/pigeon_512.png",
+      "bytes": 128904,
+      "sha256_16": "36a82413f1be06ef"
+    },
+    {
+      "path": "sprites/props/red_panic_button.png",
+      "bytes": 3121,
+      "sha256_16": "eb96344532ac12b5"
+    },
+    {
+      "path": "sprites/props/red_panic_button_512.png",
+      "bytes": 106602,
+      "sha256_16": "94fd69a2089b7744"
+    },
+    {
+      "path": "sprites/props/traffic_cone.png",
+      "bytes": 4908,
+      "sha256_16": "c764e3612bec4d25"
+    },
+    {
+      "path": "sprites/props/traffic_cone_512.png",
+      "bytes": 138485,
+      "sha256_16": "87b743f9995fd901"
+    },
+    {
+      "path": "ui/buttons/button_check_192.png",
+      "bytes": 3080,
+      "sha256_16": "479ed5a60e0af87b"
+    },
+    {
+      "path": "ui/buttons/button_close_192.png",
+      "bytes": 3301,
+      "sha256_16": "dcf6b58bf8dc96f4"
+    },
+    {
+      "path": "ui/buttons/button_home_192.png",
+      "bytes": 3003,
+      "sha256_16": "bb2b66f8044f894c"
+    },
+    {
+      "path": "ui/buttons/button_pause_192.png",
+      "bytes": 2740,
+      "sha256_16": "23c3064b777e1adc"
+    },
+    {
+      "path": "ui/buttons/button_play_192.png",
+      "bytes": 2971,
+      "sha256_16": "b4aef24ddaae0616"
+    },
+    {
+      "path": "ui/buttons/button_question_192.png",
+      "bytes": 4335,
+      "sha256_16": "d1c876f6076ac47e"
+    },
+    {
+      "path": "ui/buttons/button_restart_192.png",
+      "bytes": 3175,
+      "sha256_16": "ac9b264fe4a1d96f"
+    },
+    {
+      "path": "ui/buttons/button_settings_192.png",
+      "bytes": 3183,
+      "sha256_16": "1b5fcccaca4377fe"
+    },
+    {
+      "path": "ui/buttons/button_sound_192.png",
+      "bytes": 2964,
+      "sha256_16": "2f8de2d7cbe72e61"
+    },
+    {
+      "path": "ui/icons/apartment_icon_128.png",
+      "bytes": 25882,
+      "sha256_16": "f4b13e7760b4911f"
+    },
+    {
+      "path": "ui/icons/district_icon_128.png",
+      "bytes": 24726,
+      "sha256_16": "4f0caa297d64dffb"
+    },
+    {
+      "path": "ui/icons/house_icon_128.png",
+      "bytes": 24284,
+      "sha256_16": "bbcc64fb7d1fd7c6"
+    },
+    {
+      "path": "ui/icons/megacity_icon_128.png",
+      "bytes": 23488,
+      "sha256_16": "486d6f8bd7021a0a"
+    },
+    {
+      "path": "ui/icons/metropolis_icon_128.png",
+      "bytes": 22979,
+      "sha256_16": "86346b2b7a9558ab"
+    },
+    {
+      "path": "ui/icons/shack_icon_128.png",
+      "bytes": 22555,
+      "sha256_16": "10b74391574ba9ff"
+    },
+    {
+      "path": "ui/icons/skyscraper_icon_128.png",
+      "bytes": 19980,
+      "sha256_16": "65043a841120293d"
+    },
+    {
+      "path": "ui/icons/tent_icon_128.png",
+      "bytes": 16631,
+      "sha256_16": "d7351da0618ea0ea"
+    },
+    {
+      "path": "ui/logos/logo_city_builder_drop.png",
+      "bytes": 11618,
+      "sha256_16": "ad8208db7ab13251"
+    },
+    {
+      "path": "ui/notes/sticky_density_is_fun.png",
+      "bytes": 9314,
+      "sha256_16": "3a4adb0d1d52360a"
+    },
+    {
+      "path": "ui/notes/sticky_if_it_fits.png",
+      "bytes": 8806,
+      "sha256_16": "093fdf217533031e"
+    },
+    {
+      "path": "ui/notes/sticky_more_roads.png",
+      "bytes": 9708,
+      "sha256_16": "86df91a5e8bbc013"
+    },
+    {
+      "path": "ui/panels/board_base_900x210.png",
+      "bytes": 3718,
+      "sha256_16": "6970eb650fb79061"
+    },
+    {
+      "path": "ui/panels/game_board_frame_900x1100.png",
+      "bytes": 12468,
+      "sha256_16": "fdfedf60ef0debfd"
+    },
+    {
+      "path": "ui/panels/hazard_progress_bar_640x120.png",
+      "bytes": 1775,
+      "sha256_16": "e08ce9d8969dbf57"
+    },
+    {
+      "path": "ui/panels/modal_panel_880x540.png",
+      "bytes": 4121,
+      "sha256_16": "8ce515b2bf7ae829"
+    },
+    {
+      "path": "ui/panels/next_piece_slot_230x260.png",
+      "bytes": 1634,
+      "sha256_16": "0c6358240b8ccf75"
+    },
+    {
+      "path": "ui/panels/right_merge_chain_panel_560x1040.png",
+      "bytes": 5592,
+      "sha256_16": "64fe75e32de45006"
+    },
+    {
+      "path": "ui/panels/top_score_bar_720x180.png",
+      "bytes": 8481,
+      "sha256_16": "621159106d99927b"
+    }
+  ]
+}

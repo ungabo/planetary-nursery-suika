@@ -1,0 +1,852 @@
+{
+  "pack": "Planetary Nursery",
+  "version": "0.2",
+  "asset_count": 169,
+  "assets": [
+    {
+      "path": "README.md",
+      "bytes": 2092,
+      "type": "md"
+    },
+    {
+      "path": "atlases/buttons_atlas_4x3.json",
+      "bytes": 1710,
+      "type": "json"
+    },
+    {
+      "path": "atlases/buttons_atlas_4x3.png",
+      "bytes": 532884,
+      "type": "png"
+    },
+    {
+      "path": "atlases/merge_levels_atlas_4x2.json",
+      "bytes": 1554,
+      "type": "json"
+    },
+    {
+      "path": "atlases/merge_levels_atlas_4x2.png",
+      "bytes": 1518136,
+      "type": "png"
+    },
+    {
+      "path": "atlases/props_atlas_4x2.json",
+      "bytes": 1197,
+      "type": "json"
+    },
+    {
+      "path": "atlases/props_atlas_4x2.png",
+      "bytes": 45506,
+      "type": "png"
+    },
+    {
+      "path": "audio/music/music_nursery_in_space_loop_16s.wav",
+      "bytes": 2822444,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_asteroid_thud.wav",
+      "bytes": 35324,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_black_hole_warp.wav",
+      "bytes": 202900,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_dust_spawn.wav",
+      "bytes": 38852,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_game_over.wav",
+      "bytes": 287576,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_gas_giant_whoosh.wav",
+      "bytes": 97064,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_merge_big.wav",
+      "bytes": 123524,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_merge_small.wav",
+      "bytes": 63548,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_moon_bonk.wav",
+      "bytes": 38852,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_new_record.wav",
+      "bytes": 134108,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_next_piece.wav",
+      "bytes": 31796,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_object_bounce.wav",
+      "bytes": 15920,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_object_drop.wav",
+      "bytes": 35324,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_pebble_plink.wav",
+      "bytes": 24740,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_score_tick.wav",
+      "bytes": 7980,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_soft_pop.wav",
+      "bytes": 21212,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_star_ignite.wav",
+      "bytes": 114704,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_ui_click.wav",
+      "bytes": 12392,
+      "type": "wav"
+    },
+    {
+      "path": "audio/sfx/sfx_ui_hover.wav",
+      "bytes": 17684,
+      "type": "wav"
+    },
+    {
+      "path": "backgrounds/deep_space_nebula_1920x1080.png",
+      "bytes": 415961,
+      "type": "png"
+    },
+    {
+      "path": "backgrounds/gameplay_bg_portrait_1080x1920.png",
+      "bytes": 561173,
+      "type": "png"
+    },
+    {
+      "path": "backgrounds/nursery_room_space_window_1920x1080.png",
+      "bytes": 421057,
+      "type": "png"
+    },
+    {
+      "path": "backgrounds/starfield_tile_512.png",
+      "bytes": 19268,
+      "type": "png"
+    },
+    {
+      "path": "data/animation_manifest.json",
+      "bytes": 3009,
+      "type": "json"
+    },
+    {
+      "path": "data/audio_manifest.json",
+      "bytes": 1223,
+      "type": "json"
+    },
+    {
+      "path": "data/physics_and_merge_chain.json",
+      "bytes": 3176,
+      "type": "json"
+    },
+    {
+      "path": "data/ui_layout_portrait_1080x1920.json",
+      "bytes": 1339,
+      "type": "json"
+    },
+    {
+      "path": "docs/art_direction_notes.md",
+      "bytes": 982,
+      "type": "md"
+    },
+    {
+      "path": "docs/game_handoff_spec.md",
+      "bytes": 2133,
+      "type": "md"
+    },
+    {
+      "path": "docs/license_and_rights_notes.md",
+      "bytes": 437,
+      "type": "md"
+    },
+    {
+      "path": "effects/animations/black_hole_warp_frames/black_hole_warp_00.png",
+      "bytes": 23568,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/black_hole_warp_frames/black_hole_warp_01.png",
+      "bytes": 21464,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/black_hole_warp_frames/black_hole_warp_02.png",
+      "bytes": 22245,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/black_hole_warp_frames/black_hole_warp_03.png",
+      "bytes": 24911,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/black_hole_warp_frames/black_hole_warp_04.png",
+      "bytes": 23652,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/black_hole_warp_frames/black_hole_warp_05.png",
+      "bytes": 22730,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/black_hole_warp_frames/black_hole_warp_06.png",
+      "bytes": 23940,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/black_hole_warp_frames/black_hole_warp_07.png",
+      "bytes": 20824,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/black_hole_warp_frames/black_hole_warp_08.png",
+      "bytes": 22274,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/black_hole_warp_frames/black_hole_warp_09.png",
+      "bytes": 24081,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/black_hole_warp_frames/black_hole_warp_10.png",
+      "bytes": 22335,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/black_hole_warp_frames/black_hole_warp_11.png",
+      "bytes": 22958,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/black_hole_warp_sheet_4x3.png",
+      "bytes": 282545,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_00.png",
+      "bytes": 31551,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_01.png",
+      "bytes": 42326,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_02.png",
+      "bytes": 51206,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_03.png",
+      "bytes": 55305,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_04.png",
+      "bytes": 56993,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_05.png",
+      "bytes": 7091,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_06.png",
+      "bytes": 7182,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_07.png",
+      "bytes": 6979,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_08.png",
+      "bytes": 7082,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_09.png",
+      "bytes": 7144,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_10.png",
+      "bytes": 6962,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/merge_burst_frames/merge_burst_11.png",
+      "bytes": 6694,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/merge_burst_sheet_4x3.png",
+      "bytes": 305471,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/pop_puff_frames/pop_puff_00.png",
+      "bytes": 22224,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/pop_puff_frames/pop_puff_01.png",
+      "bytes": 29116,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/pop_puff_frames/pop_puff_02.png",
+      "bytes": 30211,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/pop_puff_frames/pop_puff_03.png",
+      "bytes": 35268,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/pop_puff_frames/pop_puff_04.png",
+      "bytes": 41654,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/pop_puff_frames/pop_puff_05.png",
+      "bytes": 52679,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/pop_puff_frames/pop_puff_06.png",
+      "bytes": 56020,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/pop_puff_frames/pop_puff_07.png",
+      "bytes": 58614,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/pop_puff_frames/pop_puff_08.png",
+      "bytes": 54042,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/pop_puff_frames/pop_puff_09.png",
+      "bytes": 51578,
+      "type": "png"
+    },
+    {
+      "path": "effects/animations/pop_puff_sheet_5x2.png",
+      "bytes": 373867,
+      "type": "png"
+    },
+    {
+      "path": "effects/drop_guide_dashed_line_128x900.png",
+      "bytes": 1388,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/glow_orb_01.png",
+      "bytes": 27943,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/glow_orb_02.png",
+      "bytes": 27975,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/glow_orb_03.png",
+      "bytes": 28317,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/glow_orb_04.png",
+      "bytes": 28742,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/glow_orb_05.png",
+      "bytes": 21371,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_01_1.png",
+      "bytes": 1736,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_01_2.png",
+      "bytes": 1459,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_01_3.png",
+      "bytes": 1206,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_02_1.png",
+      "bytes": 1738,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_02_2.png",
+      "bytes": 1478,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_02_3.png",
+      "bytes": 1240,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_03_1.png",
+      "bytes": 1752,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_03_2.png",
+      "bytes": 1446,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_03_3.png",
+      "bytes": 1238,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_04_1.png",
+      "bytes": 1803,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_04_2.png",
+      "bytes": 1489,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_04_3.png",
+      "bytes": 1246,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_05_1.png",
+      "bytes": 1690,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_05_2.png",
+      "bytes": 1416,
+      "type": "png"
+    },
+    {
+      "path": "effects/particles/sparkle_05_3.png",
+      "bytes": 876,
+      "type": "png"
+    },
+    {
+      "path": "preview_contact_sheet.png",
+      "bytes": 411230,
+      "type": "png"
+    },
+    {
+      "path": "references/concept_art_alt_planetary_nursery.png",
+      "bytes": 2282336,
+      "type": "png"
+    },
+    {
+      "path": "references/concept_art_planetary_nursery.png",
+      "bytes": 3051800,
+      "type": "png"
+    },
+    {
+      "path": "references/generated_asset_sheet_painterly.png",
+      "bytes": 3888549,
+      "type": "png"
+    },
+    {
+      "path": "references/generated_asset_sheet_ui_mockup.png",
+      "bytes": 2001646,
+      "type": "png"
+    },
+    {
+      "path": "sprites/characters/alien_guide_cheer.png",
+      "bytes": 13191,
+      "type": "png"
+    },
+    {
+      "path": "sprites/characters/alien_guide_reading.png",
+      "bytes": 11235,
+      "type": "png"
+    },
+    {
+      "path": "sprites/characters/alien_guide_sleep.png",
+      "bytes": 12191,
+      "type": "png"
+    },
+    {
+      "path": "sprites/characters/alien_guide_surprised.png",
+      "bytes": 12277,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/asteroid.png",
+      "bytes": 213698,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/asteroid_256.png",
+      "bytes": 79229,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/black_hole.png",
+      "bytes": 205316,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/black_hole_256.png",
+      "bytes": 71442,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/concept_crops/asteroid_concept_crop.png",
+      "bytes": 213698,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/concept_crops/black_hole_concept_crop.png",
+      "bytes": 205316,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/concept_crops/dust_cloud_concept_crop.png",
+      "bytes": 172417,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/concept_crops/gas_giant_concept_crop.png",
+      "bytes": 184901,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/concept_crops/moon_concept_crop.png",
+      "bytes": 162764,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/concept_crops/pebble_concept_crop.png",
+      "bytes": 159903,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/concept_crops/rocky_planet_concept_crop.png",
+      "bytes": 195054,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/concept_crops/star_concept_crop.png",
+      "bytes": 209675,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/dust_cloud.png",
+      "bytes": 172417,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/dust_cloud_256.png",
+      "bytes": 63632,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/gas_giant.png",
+      "bytes": 184901,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/gas_giant_256.png",
+      "bytes": 67614,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/moon.png",
+      "bytes": 162764,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/moon_256.png",
+      "bytes": 61689,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/pebble.png",
+      "bytes": 159903,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/pebble_256.png",
+      "bytes": 61885,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/procedural_backup/asteroid_procedural.png",
+      "bytes": 252780,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/procedural_backup/black_hole_procedural.png",
+      "bytes": 87555,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/procedural_backup/dust_cloud_procedural.png",
+      "bytes": 81856,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/procedural_backup/gas_giant_procedural.png",
+      "bytes": 257335,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/procedural_backup/moon_procedural.png",
+      "bytes": 218785,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/procedural_backup/pebble_procedural.png",
+      "bytes": 226022,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/procedural_backup/rocky_planet_procedural.png",
+      "bytes": 257942,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/procedural_backup/star_procedural.png",
+      "bytes": 202370,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/rocky_planet.png",
+      "bytes": 195054,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/rocky_planet_256.png",
+      "bytes": 70350,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/star.png",
+      "bytes": 209675,
+      "type": "png"
+    },
+    {
+      "path": "sprites/merge_levels/star_256.png",
+      "bytes": 74385,
+      "type": "png"
+    },
+    {
+      "path": "sprites/props/cosmic_book.png",
+      "bytes": 3130,
+      "type": "png"
+    },
+    {
+      "path": "sprites/props/hanging_mobile.png",
+      "bytes": 3634,
+      "type": "png"
+    },
+    {
+      "path": "sprites/props/rocket_toy.png",
+      "bytes": 4922,
+      "type": "png"
+    },
+    {
+      "path": "sprites/props/star_lamp.png",
+      "bytes": 19599,
+      "type": "png"
+    },
+    {
+      "path": "sprites/props/star_plush.png",
+      "bytes": 4454,
+      "type": "png"
+    },
+    {
+      "path": "sprites/props/telescope.png",
+      "bytes": 4834,
+      "type": "png"
+    },
+    {
+      "path": "ui/buttons/button_base_192.png",
+      "bytes": 12929,
+      "type": "png"
+    },
+    {
+      "path": "ui/buttons/button_check_192.png",
+      "bytes": 13262,
+      "type": "png"
+    },
+    {
+      "path": "ui/buttons/button_close_192.png",
+      "bytes": 13314,
+      "type": "png"
+    },
+    {
+      "path": "ui/buttons/button_home_192.png",
+      "bytes": 13245,
+      "type": "png"
+    },
+    {
+      "path": "ui/buttons/button_pause_192.png",
+      "bytes": 13150,
+      "type": "png"
+    },
+    {
+      "path": "ui/buttons/button_play_192.png",
+      "bytes": 13159,
+      "type": "png"
+    },
+    {
+      "path": "ui/buttons/button_question_192.png",
+      "bytes": 15229,
+      "type": "png"
+    },
+    {
+      "path": "ui/buttons/button_restart_192.png",
+      "bytes": 13474,
+      "type": "png"
+    },
+    {
+      "path": "ui/buttons/button_settings_192.png",
+      "bytes": 13523,
+      "type": "png"
+    },
+    {
+      "path": "ui/buttons/button_sound_192.png",
+      "bytes": 13124,
+      "type": "png"
+    },
+    {
+      "path": "ui/icons/asteroid_icon_128.png",
+      "bytes": 26458,
+      "type": "png"
+    },
+    {
+      "path": "ui/icons/black_hole_icon_128.png",
+      "bytes": 21794,
+      "type": "png"
+    },
+    {
+      "path": "ui/icons/dust_cloud_icon_128.png",
+      "bytes": 20894,
+      "type": "png"
+    },
+    {
+      "path": "ui/icons/gas_giant_icon_128.png",
+      "bytes": 21260,
+      "type": "png"
+    },
+    {
+      "path": "ui/icons/moon_icon_128.png",
+      "bytes": 20592,
+      "type": "png"
+    },
+    {
+      "path": "ui/icons/pebble_icon_128.png",
+      "bytes": 21591,
+      "type": "png"
+    },
+    {
+      "path": "ui/icons/rocky_planet_icon_128.png",
+      "bytes": 22589,
+      "type": "png"
+    },
+    {
+      "path": "ui/icons/star_icon_128.png",
+      "bytes": 22902,
+      "type": "png"
+    },
+    {
+      "path": "ui/panels/banner_ribbon_blank_760x180.png",
+      "bytes": 1778,
+      "type": "png"
+    },
+    {
+      "path": "ui/panels/game_board_frame_900x1100.png",
+      "bytes": 19380,
+      "type": "png"
+    },
+    {
+      "path": "ui/panels/modal_panel_880x540.png",
+      "bytes": 6066,
+      "type": "png"
+    },
+    {
+      "path": "ui/panels/next_piece_slot_230x260.png",
+      "bytes": 1623,
+      "type": "png"
+    },
+    {
+      "path": "ui/panels/progress_bar_empty_filled_640x120.png",
+      "bytes": 1172,
+      "type": "png"
+    },
+    {
+      "path": "ui/panels/right_merge_chain_panel_560x1040.png",
+      "bytes": 7609,
+      "type": "png"
+    },
+    {
+      "path": "ui/panels/top_score_bar_720x180.png",
+      "bytes": 1781,
+      "type": "png"
+    },
+    {
+      "path": "ui/panels/wood_base_900x210.png",
+      "bytes": 5359,
+      "type": "png"
+    },
+    {
+      "path": "ui/title_logo_planetary_nursery.png",
+      "bytes": 41792,
+      "type": "png"
+    }
+  ]
+}

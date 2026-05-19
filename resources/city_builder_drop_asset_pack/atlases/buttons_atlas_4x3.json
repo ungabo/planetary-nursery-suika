@@ -1,0 +1,60 @@
+{
+  "image": "buttons_atlas_4x3.png",
+  "cell_size": 192,
+  "sprites": {
+    "button_play": {
+      "x": 0,
+      "y": 0,
+      "w": 192,
+      "h": 192
+    },
+    "button_pause": {
+      "x": 192,
+      "y": 0,
+      "w": 192,
+      "h": 192
+    },
+    "button_home": {
+      "x": 384,
+      "y": 0,
+      "w": 192,
+      "h": 192
+    },
+    "button_settings": {
+      "x": 576,
+      "y": 0,
+      "w": 192,
+      "h": 192
+    },
+    "button_restart": {
+      "x": 0,
+      "y": 192,
+      "w": 192,
+      "h": 192
+    },
+    "button_check": {
+      "x": 192,
+      "y": 192,
+      "w": 192,
+      "h": 192
+    },
+    "button_close": {
+      "x": 384,
+      "y": 192,
+      "w": 192,
+      "h": 192
+    },
+    "button_question": {
+      "x": 576,
+      "y": 192,
+      "w": 192,
+      "h": 192
+    },
+    "button_sound": {
+      "x": 0,
+      "y": 384,
+      "w": 192,
+      "h": 192
+    }
+  }
+}
